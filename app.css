@@ -101,7 +101,7 @@ ALBUM ART BACKGROUND
 
 .Root__top-container::before {
   content: "";
-  background-image: var(--image_url);
+  background-image: url("https://catbox.moe") !important;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
